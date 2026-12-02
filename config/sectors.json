@@ -1,0 +1,6 @@
+[
+  {"name":"Finance & Markets","topic":"earnings","icon":"↗","feed":"https://www.federalreserve.gov/feeds/press_all.xml"},
+  {"name":"Technology & AI","topic":"artificial intelligence","icon":"⌘","feed":"https://www.nist.gov/news-events/information%20technology/rss.xml"},
+  {"name":"Education & Research","topic":"research","icon":"▤","feed":"https://www.nsf.gov/rss/rss_www_news.xml"},
+  {"name":"Healthcare & Medical","topic":"clinical","icon":"♡","feed":"https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"}
+]
